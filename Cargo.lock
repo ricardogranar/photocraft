@@ -7001,6 +7001,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "photocraft-genai"
+version = "0.24.6"
+dependencies = [
+ "base64 0.22.1",
+ "png 0.18.1",
+ "serde_json",
+ "thiserror 2.0.21",
+]
+
+[[package]]
 name = "photocraft-geom"
 version = "0.24.6"
 dependencies = [
